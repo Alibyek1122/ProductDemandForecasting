@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+data/*.zip
+data/*.xlsx
+data/cleaned_sales.csv
+mlruns/
+mlartifacts/
+mlflow.db

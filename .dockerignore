@@ -1,0 +1,8 @@
+.venv/
+.git/
+__pycache__/
+.DS_Store
+data/dataset.zip
+data/*.xlsx
+data/cleaned_sales.csv
+data/features.csv

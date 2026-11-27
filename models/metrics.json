@@ -1,0 +1,17 @@
+{
+    "best_model": "Random Forest",
+    "features": [
+        "Lag_1",
+        "Lag_2",
+        "Lag_3",
+        "Lag_4",
+        "Rolling_Mean_4",
+        "Month",
+        "WeekOfYear"
+    ],
+    "test_metrics": {
+        "MAE": 205.93270401218672,
+        "RMSE": 388.0685475582172,
+        "MAPE": 625.2008231466908
+    }
+}
