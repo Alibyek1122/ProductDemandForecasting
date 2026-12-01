@@ -8,3 +8,5 @@ data/cleaned_sales.csv
 mlruns/
 mlartifacts/
 mlflow.db
+# Batch prediction database
+predictions.db
