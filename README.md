@@ -411,3 +411,83 @@ Kazakh-British Technical University (KBTU)
 Course: Machine Learning
 
 Assignments: Practical Task 6 and SIS-3
+---
+
+## Practical Task 7 — Batch Prediction Pipeline
+
+### Objective
+
+Implement an automated batch prediction pipeline
+for product demand forecasting.
+
+### Technologies
+
+- Python
+- SQLite
+- Pandas
+- Scikit-learn
+- Random Forest
+- Joblib
+- Schedule
+
+### Pipeline Architecture
+
+CSV Data → SQLite Database → Batch Prediction
+→ Random Forest Model → Prediction Database
+
+The scheduler is configured to execute the
+batch prediction pipeline every 5 minutes.
+
+### Database Tables
+
+- input_data: stores product codes and model features.
+- predictions: stores prediction results and timestamps.
+
+### Project Files
+
+| File | Description |
+|---|---|
+| init_db.py | Creates the database and imports input data |
+| batch_predict.py | Generates and saves predictions |
+| scheduler.py | Schedules automatic batch predictions |
+| predictions.db | SQLite database generated locally |
+
+### How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Initialize the database:
+
+```bash
+python init_db.py
+```
+
+Run batch prediction manually:
+
+```bash
+python batch_predict.py
+```
+
+Start the automatic scheduler:
+
+```bash
+python scheduler.py
+```
+
+Stop the scheduler using Ctrl+C.
+
+### Observed Results
+
+- Input records: 100
+- Predictions per execution: 100
+- Total predictions recorded during testing: 300
+- Prediction history stored in SQLite
+- Configured scheduling interval: 5 minutes
+
+The predictions are based on historical retail data,
+not live sales data.
+
